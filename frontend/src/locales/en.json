@@ -1,0 +1,195 @@
+{
+  "app": {
+    "name": "Kecho Automation",
+    "description": "Connect your apps and automate your work"
+  },
+  "auth": {
+    "login": "Sign In",
+    "register": "Sign Up",
+    "logout": "Logout",
+    "email": "Email",
+    "password": "Password",
+    "name": "Full Name",
+    "phone": "Phone Number",
+    "language": "Preferred Language",
+    "login_to_continue": "Sign in to your account",
+    "create_account": "Create your account",
+    "have_account": "Already have an account?",
+    "no_account": "Don't have an account?",
+    "login_here": "Login here",
+    "register_here": "Register here",
+    "login_success": "Login successful",
+    "register_success": "Registration successful"
+  },
+  "pricing": {
+    "title": "Choose Your Plan",
+    "subtitle": "Select the plan that works best for your automation needs",
+    "month": "month",
+    "most_popular": "Most Popular",
+    "current_plan": "Current Plan",
+    "upgrade": "Upgrade Now",
+    "need_custom": "Need a custom plan?",
+    "contact_sales": "Contact our sales team for enterprise solutions",
+    "contact_us": "Contact Us",
+    "features": {
+      "50_runs": "50 monthly runs",
+      "500_runs": "500 monthly runs",
+      "unlimited_runs": "Unlimited runs",
+      "1_workflow": "1 active workflow",
+      "5_workflows": "5 active workflows",
+      "unlimited_workflows": "Unlimited workflows",
+      "basic_integrations": "Basic integrations",
+      "all_integrations": "All integrations",
+      "community_support": "Community support",
+      "priority_support": "Priority support",
+      "24_7_support": "24/7 support",
+      "telegram_bot": "Telegram bot access",
+      "advanced_analytics": "Advanced analytics",
+      "custom_integrations": "Custom integrations"
+    }
+  },
+
+  "home": {
+    "hero_title": "Automate Your World",
+    "hero_subtitle": "Connect your apps, automate workflows, and focus on what really matters. No coding required.",
+    "stats_title": "Trusted by Thousands",
+    "features_title": "Why Choose Kecho?",
+    "features_subtitle": "Powerful features designed to streamline your workflow and boost productivity",
+    "cta_title": "Ready to Transform Your Workflow?",
+    "cta_subtitle": "Join thousands of users who automate their tasks with Kecho. Start your free trial today.",
+    "start_free_trial": "Start Free Trial",
+    "sign_in": "Sign In",
+    "go_to_dashboard": "Go to Dashboard",
+    "get_started_free": "Get Started Free",
+    "features": {
+      "automation": {
+        "title": "Smart Automation",
+        "description": "Automate repetitive tasks with easy-to-create workflows"
+      },
+      "integration": {
+        "title": "Seamless Integration",
+        "description": "Connect your favorite apps and services effortlessly"
+      },
+      "productivity": {
+        "title": "Boost Productivity",
+        "description": "Save time and focus on what matters most"
+      },
+      "secure": {
+        "title": "Secure & Reliable",
+        "description": "Enterprise-grade security with 99.9% uptime guarantee"
+      },
+      "monitoring": {
+        "title": "24/7 Monitoring",
+        "description": "Your workflows run smoothly around the clock"
+      },
+      "fast": {
+        "title": "Lightning Fast",
+        "description": "Execute actions in milliseconds with our optimized engine"
+      }
+    },
+    "stats": {
+      "users": "Active Users",
+      "workflows": "Workflows Created",
+      "uptime": "Uptime",
+      "support": "Support"
+    }
+},
+  "dashboard": {
+    "welcome": "Welcome back",
+    "subtitle": "Here's what's happening with your workflows today",
+    "total_workflows": "Total Workflows",
+    "active_workflows": "Active Workflows",
+    "monthly_runs": "Monthly Runs",
+    "success_rate": "Success Rate",
+    "usage_title": "Monthly Usage",
+    "plan": "Plan",
+    "runs": "runs",
+    "near_limit": "You're nearing your monthly limit! Upgrade to continue",
+    "over_limit": "You've reached your monthly limit! Upgrade to continue",
+    "upgrade_now": "Upgrade Now",
+    "quick_actions": "Quick Actions",
+    "quick_actions_desc": "Manage your automations quickly"
+  },
+  "workflows": {
+    "title": "My Workflows",
+    "create_new": "Create Workflow",
+    "no_workflows": "No workflows yet",
+    "get_started": "Create your first workflow to start automating your tasks",
+    "create_first": "Create Your First Workflow",
+    "trigger": "Trigger",
+    "actions": "Actions",
+    "runs": "Total Runs",
+    "last_run": "Last Run",
+    "delete_confirm": "Delete Workflow",
+    "delete_message": "Are you sure you want to delete the workflow"
+  },
+  "workflow": {
+    "create_new": "Create New",
+    "view_all": "View All",
+    "steps": {
+      "select_trigger": "Select Trigger",
+      "add_actions": "Add Actions",
+      "review": "Review"
+    }
+  },
+  "sidebar": {
+    "dashboard": "Dashboard",
+    "workflows": "Workflows",
+    "create": "Create Workflow",
+    "upgrade": "Upgrade Plan"
+  },
+  "profile": {
+    "settings": "Settings"
+  },
+  "common": {
+    "loading": "Loading...",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "back": "Back",
+    "next": "Next",
+    "confirm": "Confirm",
+    "active": "Active",
+    "paused": "Paused"
+  },
+  "builder": {
+    "title": "Create New Workflow",
+    "steps": {
+      "select_trigger": "Select Trigger",
+      "add_actions": "Add Actions",
+      "configure": "Configure",
+      "review": "Review"
+    },
+    "choose_trigger": "Choose how your workflow starts",
+    "selected_trigger": "Selected Trigger",
+    "add_actions_description": "Select actions to perform when the trigger occurs",
+    "configure_workflow": "Configure your workflow",
+    "review_workflow": "Review Your Workflow",
+    "workflow_name": "Workflow Name",
+    "workflow_description": "Description",
+    "name_placeholder": "Enter workflow name",
+    "description_placeholder": "Describe what this workflow does",
+    "name_helper": "Give your workflow a descriptive name",
+    "description_helper": "Describe what this workflow does",
+    "selected_actions": "Selected Actions",
+    "trigger": "Trigger",
+    "actions": "Actions",
+    "back": "Back",
+    "next": "Next",
+    "create_workflow": "Create Workflow",
+    "configure_action": "Configure",
+    "remove": "Remove",
+    "save_configuration": "Save Configuration",
+    "cancel": "Cancel",
+    "workflow_details": "Workflow Details",
+    "review_trigger": "Trigger",
+    "review_actions": "Actions",
+    "configured": "Configured",
+    "no_actions": "No actions selected",
+    "required_field": "This field is required",
+     "workflow_created": "Workflow created successfully!",
+    "creation_failed": "Failed to create workflow. Please try again.",
+    "configure": "Configure" 
+  }
+}

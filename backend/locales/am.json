@@ -1,0 +1,76 @@
+{
+  "auth": {
+    "register_success": "በትክክል ተመዝግበዋል። ወደ Kecho Automation እንኳን በደህና መጡ!",
+    "login_success": "በትክክል ገብተዋል። እንኳን በደህና መጡ!",
+    "logout_success": "በትክክል ወጥተዋል",
+    "invalid_credentials": "የተሳሳተ ኢሜይል ወይም የይለፍ ቃል",
+    "user_exists": "በዚህ ኢሜይል የተመዘገበ ተጠቃሚ አለ",
+    "password_updated": "የይለፍ ቃል በትክክል ተሻሽሏል",
+    "profile_updated": "መገለጫ በትክክል ተሻሽሏል",
+    "unauthorized": "ያልተፈቀደ መዳረሻ። እባክዎ እንደገና ይግቡ",
+    "token_expired": "የመግቢያ ጊዜዎ አልቋል። እባክዎ እንደገና ይግቡ",
+    "token_invalid": "የማረጋገጫ ቶከን አይገባም"
+  },
+  "workflow": {
+    "created": "የስራ ፍሰት በትክክል ተፈጥሯል",
+    "updated": "የስራ ፍሰት በትክክል ተሻሽሏል",
+    "deleted": "የስራ ፍሰት በትክክል ተሰርዟል",
+    "not_found": "የስራ ፍሰት አልተገኘም",
+    "activated": "የስራ ፍሰት በትክክል አገልግሎት ላይ ዋለ",
+    "deactivated": "የስራ ፍሰት በትክክል ተወገደ",
+    "limit_reached": "የፕላንዎ ገደብ አልገዛም። ተጨማሪ ለመፍጠር ይሻሻሉ",
+    "execution_success": "የስራ ፍሰት በትክክል ተፈጽሟል",
+    "execution_failed": "የስራ ፍሰት መፈጸም አልተቻለም"
+  },
+  "payment": {
+    "initiated": "ክፍያ በትክክል ተጀምሯል",
+    "verified": "ክፍያ በትክክል ተረጋግጧል። ፕላንዎ ተሻሽሏል!",
+    "failed": "የክፍያ ማረጋገጫ አልተሳካም",
+    "transaction_not_found": "ግብይት አልተገኘም",
+    "invalid_plan": "የማይገባ ፕላን ተመርጧል",
+    "upgrade_success": "ፕላን በትክክል ተሻሽሏል። አዳዲስ ባህሪያትን ይንቀሳቀሱ!"
+  },
+  "validation": {
+    "email_required": "ኢሜይል ያስፈልጋል",
+    "email_invalid": "እባክዎ ትክክለኛ ኢሜይል ያስገቡ",
+    "password_required": "የይለፍ ቃል ያስፈልጋል",
+    "password_length": "የይለፍ ቃል ቢያንስ 6 ቁምፊዎች ሊኖረው ይገባል",
+    "name_required": "ሙሉ ስም ያስፈልጋል",
+    "name_length": "ስም ቢያንስ 2 ቁምፊዎች ሊኖረው ይገባል",
+    "phone_invalid": "እባክዎ ትክክለኛ ስልክ ቁጥር ያስገቡ",
+    "language_invalid": "የማይገባ ቋንቋ ተመርጧል",
+    "plan_invalid": "የማይገባ ፕላን ተመርጧል",
+    "workflow_name_required": "የስራ ፍሰት ስም ያስፈልጋል",
+    "trigger_required": "የስራ ፍሰት ማስኬያ ያስፈልጋል",
+    "actions_required": "ቢያንስ አንድ እርምጃ ያስፈልጋል"
+  },
+  "errors": {
+    "server_error": "የሶፍትዌር ስህተት። እባክዎ ቆይተው እንደገና ይሞክሩ",
+    "not_found": "መረጃ አልተገኘም",
+    "database_error": "የውሂብ ጎታ ስራ አልተሳካም",
+    "network_error": "የኔትወርክ ግንኙነት አልተሳካም",
+    "rate_limit": "በጣም ብዙ ጥያቄዎች። እባክዎ ቆይተው እንደገና ይሞክሩ",
+    "maintenance": "ስርዓቱ በጥገና ላይ ነው። እባክዎ ቆይተው እንደገና ይሞክሩ",
+    "invalid_request": "የማይገባ የጥያቄ ፎርማት",
+    "missing_parameters": "አስፈላጊ መለኪያዎች ጠፍተዋል"
+  },
+  "webhook": {
+    "invalid_signature": "የማይገባ የድር መቆለፊያ ፊርማ",
+    "processed": "የድር መቆለፊያ ጥያቄ በትክክል ተካሂዷል",
+    "telegram_connected": "የቴሌግራም ድር መቆለፊያ በትክክል ተዋቅሯል",
+    "chapa_verified": "የቻፓ ክፍያ በድር መቆለፊያ ተረጋግጧል"
+  },
+  "user": {
+    "not_found": "ተጠቃሚ አልተገኘም",
+    "inactive": "የተጠቃሚ መለያ አገልግሎት ላይ የለም",
+    "plan_limited": "የአሁኑ ፕላንዎ ይህን ባህሪ አይደግፍም",
+    "usage_near_limit": "ወርሃዊ አጠቃቀምዎ ገደብ ቅርብ ነው",
+    "usage_exceeded": "ወርሃዊ አጠቃቀምዎ ገደብ አልፎታል"
+  },
+  "success": {
+    "operation_complete": "ስራው በትክክል ተጠናቋል",
+    "data_retrieved": "መረጃ በትክክል ተገኝቷል",
+    "settings_saved": "ማስተካከያዎች በትክክል ተቀምጠዋል",
+    "preferences_updated": "ምርጫዎች በትክክል ተሻሽለዋል"
+  }
+}

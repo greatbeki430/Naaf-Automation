@@ -1,0 +1,77 @@
+{
+  "auth": {
+    "register_success": "Registration successful. Welcome to Kecho Automation!",
+    "login_success": "Login successful. Welcome back!",
+    "logout_success": "Logged out successfully",
+    "invalid_credentials": "Invalid email or password",
+    "user_exists": "User already exists with this email address",
+    "password_updated": "Password updated successfully",
+    "profile_updated": "Profile updated successfully",
+    "unauthorized": "Unauthorized access. Please login again",
+    "token_expired": "Session expired. Please login again",
+    "token_invalid": "Invalid authentication token"
+  },
+  "workflow": {
+    "created": "Workflow created successfully",
+    "updated": "Workflow updated successfully",
+    "deleted": "Workflow deleted successfully",
+    "not_found": "Workflow not found",
+    "activated": "Workflow activated successfully",
+    "deactivated": "Workflow deactivated successfully",
+    "limit_reached": "You have reached your plan limit. Upgrade to create more workflows",
+    "execution_success": "Workflow executed successfully",
+    "execution_failed": "Workflow execution failed"
+  },
+  "payment": {
+    "initiated": "Payment initiated successfully",
+    "verified": "Payment verified successfully. Your plan has been upgraded!",
+    "failed": "Payment verification failed",
+    "transaction_not_found": "Transaction not found",
+    "invalid_plan": "Invalid plan selected",
+    "upgrade_success": "Plan upgraded successfully. Enjoy your new features!"
+  },
+  "validation": {
+    "email_required": "Email is required",
+    "email_invalid": "Please provide a valid email address",
+    "password_required": "Password is required",
+    "password_length": "Password must be at least 6 characters long",
+    "name_required": "Full name is required",
+    "name_length": "Name must be at least 2 characters long",
+    "phone_invalid": "Please provide a valid phone number",
+    "language_invalid": "Invalid language selection",
+    "plan_invalid": "Invalid plan selected",
+    "workflow_name_required": "Workflow name is required",
+    "trigger_required": "Workflow trigger is required",
+    "actions_required": "At least one action is required"
+  },
+  "errors": {
+    "server_error": "Internal server error. Please try again later",
+    "not_found": "Resource not found",
+    "database_error": "Database operation failed",
+    "network_error": "Network connection failed",
+    "rate_limit": "Too many requests. Please try again later",
+    "maintenance": "System under maintenance. Please try again later",
+    "invalid_request": "Invalid request format",
+    "missing_parameters": "Required parameters are missing",
+    "validation_failed": "Validation failed"
+  },
+  "webhook": {
+    "invalid_signature": "Invalid webhook signature",
+    "processed": "Webhook processed successfully",
+    "telegram_connected": "Telegram webhook configured successfully",
+    "chapa_verified": "Chapa payment verified via webhook"
+  },
+  "user": {
+    "not_found": "User not found",
+    "inactive": "User account is inactive",
+    "plan_limited": "Your current plan doesn't support this feature",
+    "usage_near_limit": "You're nearing your monthly usage limit",
+    "usage_exceeded": "You've exceeded your monthly usage limit"
+  },
+  "success": {
+    "operation_complete": "Operation completed successfully",
+    "data_retrieved": "Data retrieved successfully",
+    "settings_saved": "Settings saved successfully",
+    "preferences_updated": "Preferences updated successfully"
+  }
+}

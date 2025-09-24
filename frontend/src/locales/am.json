@@ -1,0 +1,191 @@
+{
+  "app": {
+    "name": "Kecho Automation",
+    "description": "መተግበሪያዎችዎን ያገናኙ እና ስራዎትን አውቶማቲክ ያድርጉ"
+  },
+  "auth": {
+    "login": "ግባ",
+    "register": "ይመዝገቡ",
+    "logout": "ውጣ",
+    "email": "ኢሜይል",
+    "password": "የይለፍ ቃል",
+    "name": "ሙሉ ስም",
+    "phone": "ስልክ ቁጥር",
+    "language": "የተፈለገው ቋንቋ",
+    "login_to_continue": "ወደ አካውንትዎ ይግቡ",
+    "create_account": "መለያዎን ይፍጠሩ",
+    "have_account": "ቀድሞውኑ መለያ አሎት?",
+    "no_account": "መለያ የሎትም?",
+    "login_here": "እዚህ ይግቡ",
+    "register_here": "እዚህ ይመዝገቡ",
+    "login_success": "በትክክል ገብተዋል",
+    "register_success": "በትክክል ተመዝግበዋል"
+  },
+  "pricing": {
+    "title": "የእርስዎን ፕላን ይምረጡ",
+    "subtitle": "ለአውቶማቲክ ፍላጎትዎ በሚስማማ ሁኔታ የሚሠራውን ፕላን ይምረጡ",
+    "month": "ወር",
+    "most_popular": "በጣም ተወዳጅ",
+    "current_plan": "የአሁኑ ፕላን",
+    "upgrade": "አሁን ይሻሻሉ",
+    "need_custom": "ብጁ ፕላን ይፈልጋሉ?",
+    "contact_sales": "ለድርጅታዊ መፍትሄዎች የሽያጭ ቡድናችንን ያነጋግሩ",
+    "contact_us": "ያግኙን",
+    "features": {
+      "50_runs": "50 ወርሃዊ ሂደቶች",
+      "500_runs": "500 ወርሃዊ ሂደቶች",
+      "unlimited_runs": "ያልተገደቡ ሂደቶች",
+      "1_workflow": "1 ንቁ የስራ ፍሰት",
+      "5_workflows": "5 ንቁ የስራ ፍሰቶች",
+      "unlimited_workflows": "ያልተገደቡ የስራ ፍሰቶች",
+      "basic_integrations": "መሰረታዊ ቅንጣቢዎች",
+      "all_integrations": "ሁሉም ቅንጣቢዎች",
+      "community_support": "የማህበረሰብ ድጋፍ",
+      "priority_support": "ቅድሚያ ድጋፍ",
+      "24_7_support": "24/7 ድጋፍ",
+      "telegram_bot": "የቴሌግራም ቦት መዳረሻ",
+      "advanced_analytics": "ላቀ ትንታኔ",
+      "custom_integrations": "ብጁ ቅንጣቢዎች"
+    }
+  },
+  "dashboard": {
+    "welcome": "እንኳን ደህና መጡ",
+    "subtitle": "ዛሬ በስራ ፍሰቶችዎ ላይ የሚከናወነው ነገር ይኸውኑ",
+    "total_workflows": "ጠቅላላ ስራ ፍሰቶች",
+    "active_workflows": "ንቁ ስራ ፍሰቶች",
+    "monthly_runs": "ወርሃዊ ሂደቶች",
+    "success_rate": "የስኬት መጠን",
+    "usage_title": "ወርሃዊ አጠቃቀም",
+    "plan": "ፕላን",
+    "runs": "ሂደቶች",
+    "near_limit": "ወሰንዎ ቅርብ ነው! ለመቀጠል ይሻሻሉ",
+    "over_limit": "ወሰንዎ አልፏል! ለመቀጠል ይሻሻሉ",
+    "upgrade_now": "አሁን ይሻሻሉ",
+    "quick_actions": "ፈጣን እርምጃዎች",
+    "quick_actions_desc": "ስራ ፍሰቶችዎን በፍጥነት ያስተዳድሩ"
+  },
+  "workflows": {
+    "title": "የእኔ ስራ ፍሰቶች",
+    "create_new": "ስራ ፍሰት ይፍጠሩ",
+    "no_workflows": "እስካሁን ምንም የስራ ፍሰቶች የሉም",
+    "get_started": "ስራዎችዎን ለማስተዳደር የመጀመሪያዎን ስራ ፍሰት ይፍጠሩ",
+    "create_first": "የመጀመሪያዎን ስራ ፍሰት ይፍጠሩ",
+    "trigger": "ማስኬያ",
+    "actions": "ድርጊቶች",
+    "runs": "ጠቅላላ ሂደቶች",
+    "last_run": "የመጨረሻ ሂደት",
+    "delete_confirm": "ስራ ፍሰት ሰርዝ",
+    "delete_message": "ይህን ስራ ፍሰት መሰረዝ እንደሚፈልጉ እርግጠኛ ነዎት?"
+  },
+  "workflow": {
+    "create_new": "አዲስ ይፍጠሩ",
+    "view_all": "ሁሉንም ይመልከቱ",
+    "steps": {
+      "select_trigger": "ማስኬያ ይምረጡ",
+      "add_actions": "ድርጊቶች ይጨምሩ",
+      "review": "ግምገማ"
+    }
+  },
+  "sidebar": {
+    "dashboard": "ዳሽቦርድ",
+    "workflows": "ስራ ፍሰቶች",
+    "create": "ስራ ፍሰት ይፍጠሩ",
+    "upgrade": "ፕላን ይሻሻሉ"
+  },
+  "profile": {
+    "settings": "ማስተካከያዎች"
+  },
+  "common": {
+    "loading": "በማስጫን ላይ...",
+    "save": "አስቀምጥ",
+    "cancel": "ሰርዝ",
+    "delete": "ሰርዝ",
+    "edit": "አርትዕ",
+    "back": "ተመለስ",
+    "next": "ቀጣይ",
+    "confirm": "አረጋግጥ",
+    "active": "ንቁ",
+    "paused": "ተቆምቷል"
+  },
+  "home": {
+    "hero_title": "ዓለምዎን አውቶማቲክ ያድርጉ",
+    "hero_subtitle": "መተግበሪያዎችዎን ያገናኙ፣ የስራ ፍሰቶችን አውቶማቲክ ያድርጉ እና በእውነት ጠቃሚ ነገሮች ላይ ያተኩሩ። የኮድ ጽሑፍ አያስፈልግም።",
+    "stats_title": "በሺዎች የታመነ",
+    "features_title": "ለምን Kecho ይመርጡ?",
+    "features_subtitle": "የስራ ፍሰትዎን ለማሻሻል እና ምርታማነትን ለመጨመር የተነደፉ ኃይለኛ ባህሪያት",
+    "cta_title": "የስራ ፍሰትዎን ለመቀየር ዝግጁ ኖት?",
+    "cta_subtitle": "ተግባራቶቻቸውን በKecho አውቶማቲክ የሚያደርጉ በሺዎች የሚቆጠሩ ተጠቃሚዎች ይቀላቀሉ። ዛሬ ነፃ ፈተናዎን ይጀምሩ።",
+    "start_free_trial": "ነፃ ፈተና ይጀምሩ",
+    "sign_in": "ግባ",
+    "go_to_dashboard": "ወደ ዳሽቦርድ ይሂዱ",
+    "get_started_free": "ነፃ ይጀምሩ",
+    "features": {
+      "automation": {
+        "title": "ብልህ አውቶሜሽን",
+        "description": "በቀላሉ ሊፈጠሩ የሚችሉ የስራ ፍሰቶች በመጠቀም ተደጋጋሚ ተግባራትን አውቶማቲክ ያድርጉ"
+      },
+      "integration": {
+        "title": "ያለማገጃ ውህደት",
+        "description": "የሚወዷቸውን መተግበሪያዎች እና አገልግሎቶች በቀላሉ ያገናኙ"
+      },
+      "productivity": {
+        "title": "ምርታማነት ይጨምሩ",
+        "description": "ጊዜ ይቆጥቡ እና በጣም ጠቃሚ በሆኑ ነገሮች ላይ ያተኩሩ"
+      },
+      "secure": {
+        "title": "ደህንነት እና አስተማማኝነት",
+        "description": "የድርጅት ደረጃ ደህንነት ከ99.9% የስራ ማያለል ዋስትና"
+      },
+      "monitoring": {
+        "title": "24/7 ቁጥጥር",
+        "description": "የስራ ፍሰቶችዎ በሙሉ ጊዜ በቀላሉ ይሰራሉ"
+      },
+      "fast": {
+        "title": "የደመና ፍጥነት",
+        "description": "በሚሊሴኮንዶች ውስጥ እርምጃዎችን በተመቻቸ ሞተርችን ይፈጽሙ"
+      }
+    },
+    "stats": {
+      "users": "ንቁ ተጠቃሚዎች",
+      "workflows": "የተፈጠሩ የስራ ፍሰቶች",
+      "uptime": "የስራ ማያለል",
+      "support": "ድጋፍ"
+    }
+  },
+  "builder": {
+    "title": "አዲስ የስራ ፍሰት ይፍጠሩ",
+    "steps": {
+      "select_trigger": "ማስኬያ ይምረጡ",
+      "add_actions": "ድርጊቶች ይጨምሩ",
+      "configure": "አስተካክል",
+      "review": "ግምገማ"
+    },
+    "choose_trigger": "የስራ ፍሰትዎ እንዴት እንደሚጀምር ይምረጡ",
+    "selected_trigger": "የተመረጠ ማስኬያ",
+    "add_actions_description": "ማስኬያው በሚከሰትበት ጊዜ ለመከናወን ድርጊቶችን ይምረጡ",
+    "configure_workflow": "የስራ ፍሰትዎን ያስተካክሉ",
+    "review_workflow": "የስራ ፍሰትዎን ይገምግሙ",
+    "workflow_name": "የስራ ፍሰት ስም",
+    "workflow_description": "መግለጫ",
+    "name_placeholder": "የስራ ፍሰት ስም ያስገቡ",
+    "description_placeholder": "ይህ የስራ ፍሰት ምን እንደሚሰራ ይግለጹ",
+    "name_helper": "ለስራ ፍሰትዎ ግልጽ ስም ይስጡ",
+    "description_helper": "ይህ የስራ ፍሰት ምን እንደሚሰራ ይግለጹ",
+    "selected_actions": "የተመረጡ ድርጊቶች",
+    "trigger": "ማስኬያ",
+    "actions": "ድርጊቶች",
+    "back": "ተመለስ",
+    "next": "ቀጣይ",
+    "create_workflow": "የስራ ፍሰት ይፍጠሩ",
+    "configure_action": "አስተካክል",
+    "remove": "ሰርዝ",
+    "save_configuration": "ማስተካከያ አስቀምጥ",
+    "cancel": "ሰርዝ",
+    "workflow_details": "የስራ ፍሰት ዝርዝሮች",
+    "review_trigger": "ማስኬያ",
+    "review_actions": "ድርጊቶች",
+    "configured": "ተስተካክሏል",
+    "no_actions": "ምንም ድርጊቶች አልተመረጡም",
+    "required_field": "ይህ መስክ ያስፈልጋል"
+  }
+}

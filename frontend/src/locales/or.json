@@ -1,0 +1,192 @@
+{
+  "app": {
+    "name": "Kecho Automation",
+    "description": "App-pheeša keessan qilxuu fi hojii keessan automate gochuu"
+  },
+  "auth": {
+    "login": "Seeni",
+    "register": "Galmeessi",
+    "logout": "Ba'i",
+    "email": "Imeeli",
+    "password": "Jecha Iccitii",
+    "name": "Maqaa Guutuu",
+    "phone": "Lakkoofsa Bilbila",
+    "language": "Afaan Filatamu",
+    "login_to_continue": "Akkaawuntii keessan seenuu",
+    "create_account": "Akkaawuntii keessan uumuu",
+    "have_account": "Akkaawuntii qabduu?",
+    "no_account": "Akkaawuntii hin qabduu?",
+    "login_here": "Asii seenuu",
+    "register_here": "Asii galmeessuu",
+    "login_success": "Seenun sirriitti gaggeeffame",
+    "register_success": "Galmeeffannii sirriitti gaggeeffame"
+  },
+  "pricing": {
+    "title": "Kaardii Keessan Filadhaa",
+    "subtitle": "Kaardii automation filannoo keessanif toltuudhaan hojjetu filadhaa",
+    "month": "ji'a",
+    "most_popular": "Baayyee Kan Jaallatamu",
+    "current_plan": "Kaardii Ammaa",
+    "upgrade": "Amma Jijjiiri",
+    "need_custom": "Kaardii sirreessuu barbaaddaa?",
+    "contact_sales": "Giddugalaa enterprise filannoo gosa gurgurtaa keenya waliin haasofsiisaa",
+    "contact_us": "Nu Qunnamaa",
+    "features": {
+      "50_runs": "Runs 50 ji'aa",
+      "500_runs": "Runs 500 ji'aa",
+      "unlimited_runs": "Runs hin daangeffamne",
+      "1_workflow": "Hojii 1 hojiiraawaa",
+      "5_workflows": "Hojii 5 hojiiraawaa",
+      "unlimited_workflows": "Hojiiwwan hin daangeffamne",
+      "basic_integrations": "Qindoomina salphaa",
+      "all_integrations": "Qindoomina hunda",
+      "community_support": "Deeggarsa hawaasa",
+      "priority_support": "Deeggarsa durii",
+      "24_7_support": "Deeggarsa 24/7",
+      "telegram_bot": "Saffisuu bot telegram",
+      "advanced_analytics": "Qorannoo gadi fagoo",
+      "custom_integrations": "Qindoomina sirreessaa"
+    }
+  },
+  "dashboard": {
+    "welcome": "Baga nagaan dhuftan",
+    "subtitle": "Wanti har'a hojii keessan waliin raawwatamu haa ta'u",
+    "total_workflows": "Hojii Waliigalaa",
+    "active_workflows": "Hojii Hojiiraawaa",
+    "monthly_runs": "Runs Ji'a",
+    "success_rate": "Sadarkaa Milkaa'ina",
+    "usage_title": "Fayyadama Ji'a",
+    "plan": "Kaardii",
+    "runs": "runs",
+    "near_limit": "Limitii keessan dhihootti argama! Itti fufuuf upgrade gochuu",
+    "over_limit": "Limitii keessan darbite! Itti fufuuf upgrade gochuu",
+    "upgrade_now": "Amma Upgrade Gochi",
+    "quick_actions": "Hojiifannoo Dafaa",
+    "quick_actions_desc": "Automation keessan dafaan bulchi"
+  },
+  "workflows": {
+    "title": "Hojiiwwan Koo",
+    "create_new": "Hojii Uumi",
+    "no_workflows": "Hanga ammaatti hojiiwwan hin jiru",
+    "get_started": "Hojiiwwan keessan automate gochuu eegaluuf hojii keessan kan tokkoffaa uumaa",
+    "create_first": "Hojii Keessan Kan Tokkoffaa Uumaa",
+    "trigger": "Tanxisuu",
+    "actions": "Hojiiwwan",
+    "runs": "Runs Waliigalaa",
+    "last_run": "Runs Duraa",
+    "delete_confirm": "Hojii Delete Gochuu",
+    "delete_message": "Hojii kana delete gochuu barbaaddaa mirkaneeffattaa?"
+  },
+  "workflow": {
+    "create_new": "Haaraa Uumi",
+    "view_all": "Hundaa Ilaali",
+    "steps": {
+      "select_trigger": "Trigger Filadhu",
+      "add_actions": "Actions Dabalachiisi",
+      "review": "Irraa Deebi'i Ilaali"
+    }
+  },
+  "sidebar": {
+    "dashboard": "Dashboard",
+    "workflows": "Hojiiwwan",
+    "create": "Hojii Uumi",
+    "upgrade": "Kaardii Jijjiira"
+  },
+  "profile": {
+    "settings": "Settings"
+  },
+  "common": {
+    "loading": "Loading...",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "back": "Back",
+    "next": "Next",
+    "confirm": "Confirm",
+    "active": "Hojiiraawaa",
+    "paused": "Dhaabbataa"
+  },
+  "home": {
+    "hero_title": "Addunyaa Keessan Automate Gochaa",
+    "hero_subtitle": "App-pheeša keessan qilxuu, hojii automate gochuu fi waan gahaa irratti xiqqoo hojjedhaa. Koodii hin barbaachisu.",
+    "stats_title": "Kumootaan Amantaa",
+    "features_title": "Maaliif Kecho Filattu?",
+    "features_subtitle": "Tooftaa hojii keessan fooyyessuufi productivity dabaluuf kan sirreeffame tooftaa cimaa",
+    "cta_title": "Hojii Keessan Jijjiiruu Ready Taattaa?",
+    "cta_subtitle": "Kumootaan fayyadamtoota hojii isaanii Kecho waliin automate gochaan kessa hirmaatii. Har'a free trial eegaluu.",
+    "start_free_trial": "Free Trial Eegaluu",
+    "sign_in": "Seeni",
+    "go_to_dashboard": "Dashboardtti Deemi",
+    "get_started_free": "Free Eegaluu",
+    "features": {
+      "automation": {
+        "title": "Automation Geessisa",
+        "description": "Hojii dabalataa automate gochuu hojii salphaa uumuu waliin"
+      },
+      "integration": {
+        "title": "Qindoomina Hin Ciniinnee",
+        "description": "App-pheeša jaallattanii fi tajaajilaa hin cufneen qilxu"
+      },
+      "productivity": {
+        "title": "Productivity Dabalachiisi",
+        "description": "Yeroo qusadhuu fi waan gahaa irratti xiqqoo hojjedhu"
+      },
+      "secure": {
+        "title": "Turtii fi Amantaa",
+        "description": "Turtii sadarkaa enterprise wajjiin 99.9% uptime warranna"
+      },
+      "monitoring": {
+        "title": "Qorannoo 24/7",
+        "description": "Hojiiwwan keessan yeroo hunda fooyya'aan hojjetu"
+      },
+      "fast": {
+        "title": "Ariifataa Keelloo",
+        "description": "Hojii millisecondii keessatti engine keenya optimize waliin hojjetu"
+      }
+    },
+    "stats": {
+      "users": "Fayyadamtoota Hojiiraawaa",
+      "workflows": "Hojiiwwan Uumame",
+      "uptime": "Uptime",
+      "support": "Deeggarsa"
+    }
+  },
+  "builder": {
+    "title": "Hojii Haaraa Uumi",
+    "steps": {
+      "select_trigger": "Trigger Filadhu",
+      "add_actions": "Actions Dabalachiisi",
+      "configure": "Sirreessi",
+      "review": "Irraa Deebi'i Ilaali"
+    },
+    "choose_trigger": "Hojii keessan akkamitti eegaluu filadhaa",
+    "selected_trigger": "Trigger Filatame",
+    "add_actions_description": "Trigger yeroo raawwatu hojjetuuf action filadhaa",
+    "configure_workflow": "Hojii keessan sirreessaa",
+    "review_workflow": "Hojii Keessan Irraa Deebi'i Ilaalaa",
+    "workflow_name": "Maqaa Hojii",
+    "workflow_description": "Ibsa",
+    "name_placeholder": "Maqaa hojii galmeessi",
+    "description_placeholder": "Hojiin kun maal hojjetu ibsi",
+    "name_helper": "Hojii keessan maqaa ibsuu kennaa",
+    "description_helper": "Hojiin kun maal hojjetu ibsi",
+    "selected_actions": "Actionwwan Filataman",
+    "trigger": "Trigger",
+    "actions": "Actionwwan",
+    "back": "Duuba",
+    "next": "Itaana",
+    "create_workflow": "Hojii Uumi",
+    "configure_action": "Sirreessi",
+    "remove": "Haqui",
+    "save_configuration": "Sirreeffama Save Gochuu",
+    "cancel": "Cancel",
+    "workflow_details": "Hojii Ibsa",
+    "review_trigger": "Trigger",
+    "review_actions": "Actionwwan",
+    "configured": "Sirreeffame",
+    "no_actions": "Action hin filatamne",
+    "required_field": "Kana barbaachisaa dha"
+  }
+
+}

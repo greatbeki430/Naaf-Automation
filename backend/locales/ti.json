@@ -1,0 +1,76 @@
+{
+  "auth": {
+    "register_success": "ቅኑዕ ተመዝጊቡ። ናብ Kecho Automation እንቋዕ ብደሓን መጻኹም!",
+    "login_success": "ቅኑዕ ኣቲጉን። እንቋዕ ብደሓን መጻኹም!",
+    "logout_success": "ቅኑዕ ወጻእኩም",
+    "invalid_credentials": "ዘይቅኑዕ ኢመይል ወይ ዘርዚር ቃል",
+    "user_exists": "ብዚ ኢመይል ዝተመዝገበ ተጠቃሚ ኣሎ",
+    "password_updated": "ዘርዚር ቃል ቅኑዕ ተለዊጡ",
+    "profile_updated": "መገለጺ ቅኑዕ ተለዊጡ",
+    "unauthorized": "ዘይተፈቓደ መእተዊ። በጃኹም ደጊምኩም እተዉ",
+    "token_expired": "ናይ ምእታው ግዜኹም ኣብ ወዲኡ። በጃኹም ደጊምኩም እተዉ",
+    "token_invalid": "ዘይቅኑዕ ናይ ምርግጋጽ ቶከን"
+  },
+  "workflow": {
+    "created": "ስራሕ ፍሰት ቅኑዕ ተፈጢሩ",
+    "updated": "ስራሕ ፍሰት ቅኑዕ ተለዊጡ",
+    "deleted": "ስራሕ ፍሰት ቅኑዕ ተሰሪዙ",
+    "not_found": "ስራሕ ፍሰት ኣይተረኽበን",
+    "activated": "ስራሕ ፍሰት ቅኑዕ ኣገልግሎት ኣብ ወዲኡ",
+    "deactivated": "ስራሕ ፍሰት ቅኑዕ ኣገልግሎት ካብ ወዲኡ ተወጊዱ",
+    "limit_reached": "ዶብ ፕላንኩም ኣትዩ። ንምዝራብ ኣሓድሩ",
+    "execution_success": "ስራሕ ፍሰት ቅኑዕ ተፈጺሙ",
+    "execution_failed": "ስራሕ ፍሰት ምፍጻም ኣይተኻእለን"
+  },
+  "payment": {
+    "initiated": "ክፍሊት ቅኑዕ ተጅምሮ",
+    "verified": "ክፍሊት ቅኑዕ ተረጋጊጹ። ፕላንኩም ተለዊጡ!",
+    "failed": "ናይ ክፍሊት ምርግጋጽ ኣይተራእየን",
+    "transaction_not_found": "ግብራት ኣይተረኽበን",
+    "invalid_plan": "ዘይቅኑዕ ፕላን ተመሪጹ",
+    "upgrade_success": "ፕላን ቅኑዕ ተለዊጡ። ሓዳስ ባህርያት ተጠቐሙ!"
+  },
+  "validation": {
+    "email_required": "ኢመይል የድሊ",
+    "email_invalid": "በጃኹም ቅኑዕ ኢመይል ኣእትዉ",
+    "password_required": "ዘርዚር ቃል የድሊ",
+    "password_length": "ዘርዚር ቃል እንተዘይኮነ 6 ፊደላት ክኸውን ኣለዎ",
+    "name_required": "ህሉው ስም የድሊ",
+    "name_length": "ስም እንተዘይኮነ 2 ፊደላት ክኸውን ኣለዎ",
+    "phone_invalid": "በጃኹም ቅኑዕ ቁጽሪ ተሌፎን ኣእትዉ",
+    "language_invalid": "ዘይቅኑዕ ቋንቋ ተመሪጹ",
+    "plan_invalid": "ዘይቅኑዕ ፕላን ተመሪጹ",
+    "workflow_name_required": "ስም ስራሕ ፍሰት የድሊ",
+    "trigger_required": "ጸለመ ስራሕ ፍሰት የድሊ",
+    "actions_required": "እንተዘይኮነ ሓንቲ ተግባር የድሊ"
+  },
+  "errors": {
+    "server_error": "ጉድለት ሶፍትዌር። በጃኹም ድሕሪ ግዜ ደጊምኩም ፈትኑ",
+    "not_found": "ዕንክሊል ኣይተረኽበን",
+    "database_error": "ስራሕ ዳታቤዝ ኣይተኻእለን",
+    "network_error": "ተኽእሎ ኔትዎርክ ኣይተኻእለን",
+    "rate_limit": "ዜድልዩ ሕቶታት። በጃኹም ድሕሪ ግዜ ደጊምኩም ፈትኑ",
+    "maintenance": "ሲስተም ኣብ ጽገና ኣሎ። በጃኹም ድሕሪ ግዜ ደጊምኩም ፈትኑ",
+    "invalid_request": "ዘይቅኑዕ ኣገባብ ሕቶ",
+    "missing_parameters": "ዜድልዩ መለክዒታት ጠፊኡ"
+  },
+  "webhook": {
+    "invalid_signature": "ዘይቅኑዕ ፊርማ ዌብሁክ",
+    "processed": "ሕቶ ዌብሁክ ቅኑዕ ተፈጺሙ",
+    "telegram_connected": "ዌብሁክ ተሌግራም ቅኑዕ ተዳለወ",
+    "chapa_verified": "ክፍሊት ቻፓ ብዌብሁክ ተረጋጊጹ"
+  },
+  "user": {
+    "not_found": "ተጠቃሚ ኣይተረኽበን",
+    "inactive": "ኣካውንት ተጠቃሚ ኣገልግሎት ኣይኮነን",
+    "plan_limited": "ፕላንኩም ነዚ ባህሪ ኣይደግፎን",
+    "usage_near_limit": "ወርሓዊ ኣጠሓሕልኩም ኣብ ጥቓ ኣሎ",
+    "usage_exceeded": "ወርሓዊ ኣጠሓሕልኩም ኣትዩ"
+  },
+  "success": {
+    "operation_complete": "ስራሕ ቅኑዕ ተዛዘመ",
+    "data_retrieved": "ውሳነ ቅኑዕ ተረኺቡ",
+    "settings_saved": "ማሻኻኺታት ቅኑዕ ተዓቂቡ",
+    "preferences_updated": "ቅድመ ምርጫታት ቅኑዕ ተለዊጡ"
+  }
+}

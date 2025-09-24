@@ -1,0 +1,76 @@
+{
+  "auth": {
+    "register_success": "Galmeeffannii sirriitti gaggeeffame. Kecho Automationtti baga nagaan dhuftan!",
+    "login_success": "Seenun sirriitti gaggeeffame. Baga nagaan dhuftan!",
+    "logout_success": "Sirriitti ba'ame",
+    "invalid_credentials": "Imeeli ykn jecha iccitii dogoggora",
+    "user_exists": "Fayyadamaa imeeli kana waliin galmeeffamee jira",
+    "password_updated": "Jecha iccitii sirriitti jijjiirame",
+    "profile_updated": "Profile sirriitti jijjiirame",
+    "unauthorized": "Daa'imman dhiyeessuu hin dandeenye. Maaloo irra deebi'aa seenaa",
+    "token_expired": "Yeroo seenaa dhumee. Maaloo irra deebi'aa seenaa",
+    "token_invalid": "Token mirkanaa'aa hin taane"
+  },
+  "workflow": {
+    "created": "Hojii sirriitti uumame",
+    "updated": "Hojii sirriitti jijjiirame",
+    "deleted": "Hojii sirriitti haqe",
+    "not_found": "Hojii hin argamne",
+    "activated": "Hojii sirriitti hojiiraawaa ta'e",
+    "deactivated": "Hojii sirriitti dhaabbataa ta'e",
+    "limit_reraged": "Limii kaardii keessan darbite. Dabalataa uumuuf upgrade gochaa",
+    "execution_success": "Hojii sirriitti hojjetame",
+    "execution_failed": "Hojii hojjechuu hin dandeenye"
+  },
+  "payment": {
+    "initiated": "Kaffaltii sirriitti eegale",
+    "verified": "Kaffaltii sirriitti mirkaneffame. Kaardii keessan jijjiirame!",
+    "failed": "Mirkanaa'ina kaffaltii hin taane",
+    "transaction_not_found": "Dhaabbataa hin argamne",
+    "invalid_plan": "Kaardii hin taane filatame",
+    "upgrade_success": "Kaardii sirriitti jijjiirame. Fayyadamaa tooftaa haaraa!"
+  },
+  "validation": {
+    "email_required": "Imeeli barbaachisaa dha",
+    "email_invalid": "Maaloo imeeli sirrii kenni",
+    "password_required": "Jecha iccitii barbaachisaa dha",
+    "password_length": "Jecha iccitii qubeen 6 qabaachuu qaba",
+    "name_required": "Maqaa guutuu barbaachisaa dha",
+    "name_length": "Maqaan qubeen 2 qabaachuu qaba",
+    "phone_invalid": "Maaloo lakkoofsa bilbila sirrii kenni",
+    "language_invalid": "Afaan hin taane filatame",
+    "plan_invalid": "Kaardii hin taane filatame",
+    "workflow_name_required": "Maqaa hojii barbaachisaa dha",
+    "trigger_required": "Tanxisuu hojii barbaachisaa dha",
+    "actions_required": "Yoo xiqqaate tokko action barbaachisaa dha"
+  },
+  "errors": {
+    "server_error": "Dogoggora software. Maaloo booda irra deebi'aa yaali",
+    "not_found": "Odeeffannoo hin argamne",
+    "database_error": "Hojii database hin taane",
+    "network_error": "Shaffaxii network hin taane",
+    "rate_limit": "Gaafii baay'ee. Maaloo booda irra deebi'aa yaali",
+    "maintenance": "Sisteemi maintenance irratti jira. Maaloo booda irra deebi'aa yaali",
+    "invalid_request": "Gosa gaafii hin taane",
+    "missing_parameters": "Parameter barbaachisoo hin argamne"
+  },
+  "webhook": {
+    "invalid_signature": "Signature webhook hin taane",
+    "processed": "Gaafii webhook sirriitti hojjetame",
+    "telegram_connected": "Webhook telegram sirriitti sirreeffame",
+    "chapa_verified": "Kaffaltii chapa webhook mirkaneffame"
+  },
+  "user": {
+    "not_found": "Fayyadamaa hin argamne",
+    "inactive": "Akkaawuntii fayyadamaa hin hojjenye",
+    "plan_limited": "Kaardii ammaa keessan tooftaa kana hin deeggare",
+    "usage_near_limit": "Limii fayyadamaa ji'aatti dhihootti argama",
+    "usage_exceeded": "Limii fayyadamaa ji'aatti darbite"
+  },
+  "success": {
+    "operation_complete": "Hojii sirriitti xumurrame",
+    "data_retrieved": "Odeeffannoo sirriitti argame",
+    "settings_saved": "Sirreeffama sirriitti kayyame",
+    "preferences_updated": "Filannoo sirriitti jijjiirame"
+  }
+}

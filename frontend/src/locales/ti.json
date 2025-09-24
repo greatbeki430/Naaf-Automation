@@ -1,0 +1,191 @@
+{
+  "app": {
+    "name": "Kecho Automation",
+    "description": "መተግበሪያታትኩም ኣገናንዑ ስራሕኩም ኣውቶማቲክ ግበሩ"
+  },
+  "auth": {
+    "login": "እቶ",
+    "register": "ተመዝገቡ",
+    "logout": "ውጻእ",
+    "email": "ኢመይል",
+    "password": "የይለፍ ቃል",
+    "name": "ህሉው ስም",
+    "phone": "ቁጽሪ ተሌፎን",
+    "language": "ቋንቋ ተፈላጊ",
+    "login_to_continue": "ናብ ኣካውንትኩም እተዉ",
+    "create_account": "ኣካውንትኩም ፍጠሩ",
+    "have_account": "ቀደም ኣካውንት ኣሎኩም?",
+    "no_account": "ኣካውንት የብልኩምን?",
+    "login_here": "ኣብዚ እቶ",
+    "register_here": "ኣብዚ ተመዝገቡ",
+    "login_success": "ቅኑዕ ኣቲጉን",
+    "register_success": "ቅኑዕ ተመዝጊቡ"
+  },
+  "pricing": {
+    "title": "ፕላንኩም ምረጹ",
+    "subtitle": "ንስራሕ ኣውቶማቲክ ንምግባር ዝሰርሕ ፕላን ምረጹ",
+    "month": "ወርሒ",
+    "most_popular": "እተወሳኸ",
+    "current_plan": "ሕጂዎ ፕላን",
+    "upgrade": "ሕጂ ኣሓድሩ",
+    "need_custom": "ብጁ ፕላን ትደልዩ?",
+    "contact_sales": "ንንግዲኹም ንዕዮ መፍትሒ ንሽያጭ ጋንታና ተራኸቡ",
+    "contact_us": "ራኸቡና",
+    "features": {
+      "50_runs": "50 ወርሓዊ ስራሕ",
+      "500_runs": "500 ወርሓዊ ስራሕ",
+      "unlimited_runs": "ስራሕ ዘይተሰናደነ",
+      "1_workflow": "1 ንቑር ስራሕ ፍሰት",
+      "5_workflows": "5 ንቑር ስራሕ ፍሰት",
+      "unlimited_workflows": "ስራሕ ፍሰት ዘይተሰናደነ",
+      "basic_integrations": "ቀንዲ ምትእትታው",
+      "all_integrations": "ኩሉ ምትእትታው",
+      "community_support": "ደገፍ ማሕበረሰብ",
+      "priority_support": "ደገፍ ቅድሚት",
+      "24_7_support": "24/7 ደገፍ",
+      "telegram_bot": "ተሌግራም ቦት ምእታው",
+      "advanced_analytics": "ላቅዲ ትንተና",
+      "custom_integrations": "ብጁ ምትእትታው"
+    }
+  },
+  "dashboard": {
+    "welcome": "እንቋዕ ብደሓን መጻኹም",
+    "subtitle": "ሎሚ ኣብ ስራሕ ፍሰትኩም ዘሎ ነገራት እዚ እዩ",
+    "total_workflows": "ጠቕላላ ስራሕ ፍሰት",
+    "active_workflows": "ንቑራት ስራሕ ፍሰት",
+    "monthly_runs": "ወርሓዊ ስራሕ",
+    "success_rate": "ናብ ስኒቑ ዝወስድ",
+    "usage_title": "ወርሓዊ ኣጠሓሕላ",
+    "plan": "ፕላን",
+    "runs": "ስራሕ",
+    "near_limit": "ዶብ ኩም ኣብ ጥቓ ኣሎ! ንምቕጻል ኣሓድሩ",
+    "over_limit": "ዶብ ኩም ኣትዩ! ንምቕጻል ኣሓድሩ",
+    "upgrade_now": "ሕጂ ኣሓድሩ",
+    "quick_actions": "ቅልጡፍ ስርሑ",
+    "quick_actions_desc": "ኣውቶሜሽንኩም ቅልጡፍ ኣስተድድሩ"
+  },
+  "workflows": {
+    "title": "ውዳበ ስራሕተይ",
+    "create_new": "ሓድሽ ስራሕ ፍሰት ፍጠር",
+    "no_workflows": "ውዳበ ስራሕ ፍሰት ኣይተረኽበን",
+    "get_started": "ስራሕኩም ንምንሳሕ ናይ መጀመርታ ስራሕ ፍሰት ፍጠሩ",
+    "create_first": "ናይ መጀመርታ ስራሕ ፍሰትኩም ፍጠሩ",
+    "trigger": "ምንቅስቓስ",
+    "actions": "ተግባራት",
+    "runs": "ጠቕላላ ስራሕ",
+    "last_run": "ዝወሃበ ስራሕ",
+    "delete_confirm": "ስራሕ ፍሰት ስረዝ",
+    "delete_message": "እዚ ስራሕ ፍሰት ክትሰርዙ ርግጸኛ ዲኻ?"
+  },
+  "workflow": {
+    "create_new": "ሓድሽ ፍጠር",
+    "view_all": "ኩሉ ርአ",
+    "steps": {
+      "select_trigger": "ጸለመ ምረጽ",
+      "add_actions": "ተግባራት ዕምሩ",
+      "review": "ምርምር"
+    }
+  },
+  "sidebar": {
+    "dashboard": "ዳሽቦርድ",
+    "workflows": "ስራሕ ፍሰት",
+    "create": "ስራሕ ፍሰት ፍጠር",
+    "upgrade": "ፕላን ኣሓድር"
+  },
+  "profile": {
+    "settings": "ማስተካከያት"
+  },
+  "common": {
+    "loading": "ተጻሚጡ ኣሎ...",
+    "save": "ኣሕዝን",
+    "cancel": "ኣትርፍ",
+    "delete": "ሰርዝ",
+    "edit": "ኣርህ",
+    "back": "ተመለስ",
+    "next": "ቀጺል",
+    "confirm": "ኣረጋግጽ",
+    "active": "ንቑር",
+    "paused": "ደው በለ"
+  },
+  "home": {
+    "hero_title": "ዓለምኩም ኣውቶማቲክ ግበሩ",
+    "hero_subtitle": "መተግበሪያታትኩም ኣገናንዑ፣ ስራሕ ፍሰት ኣውቶማቲክ ግበሩ እሞ ኣብ እቲ ትሪት ዘሎ ነገራት ኣተኵሩ። ኮድ ኣየድልን።",
+    "stats_title": "ብሺኦች ዝተኣማነዎ",
+    "features_title": "ስለምንታይ Kecho ትመርጹ?",
+    "features_subtitle": "ስራሕ ፍሰትኩም ንምህዳም ከምኡውን ልህቃነ ንምዕባይ ዝተነድፈ ሓያል ባህርያት",
+    "cta_title": "ስራሕ ፍሰትኩም ንምቕያር ድሉው ዲኻ?",
+    "cta_subtitle": "ተግባራቶም ብKecho ኣውቶማቲክ ዝገብርዎ ብሺኦች ተጠቃሚታት ተጸንቀሩ። ሎሚ ናይ ነፃ ፈተናኩም ጀሚሩ።",
+    "start_free_trial": "ነፃ ፈተና ጀሚሩ",
+    "sign_in": "እቶ",
+    "go_to_dashboard": "ናብ ዳሽቦርድ ኪዱ",
+    "get_started_free": "ብነፃ ጀሚሩ",
+    "features": {
+      "automation": {
+        "title": "ጥበባዊ ኣውቶሜሽን",
+        "description": "ብቐሊሉ ክትፈጥርዎ ዝኽእሉ ስራሕ ፍሰታት ብምጥቃም ድጋፍ ዘድሊ ተግባራት ኣውቶማቲክ ግበሩ"
+      },
+      "integration": {
+        "title": "ዘይተቆራረጸ ምትእትታው",
+        "description": "��ተግበሪያታትኩም ከምኡውን ኣገልግሎታት ብዘይ ጻዕሪ ኣገናንዑ"
+      },
+      "productivity": {
+        "title": "ልህቃነ ኣዕብዩ",
+        "description": "ግዜ ዓለጉ ከምኡውን ኣብ እቲ ዝከፍል ነገራት ኣተኵሩ"
+      },
+      "secure": {
+        "title": "ውሑስን ኣማኒን",
+        "description": "ደረጃ ንግዲ ውሑስነት ምስ 99.9% ኣገልግሎት ዋስትና"
+      },
+      "monitoring": {
+        "title": "24/7 ቁጽጽር",
+        "description": "ስራሕ ፍሰትኩም ኣብ ኵሉ ግዜ ብስሉስ ይሰርሕ"
+      },
+      "fast": {
+        "title": "ብርቱዕ ፍጥነት",
+        "description": "ኣክሽንታት ብሚሊሰኮንድ ብተመቻቺ ሞተርና ፈጺሙ"
+      }
+    },
+    "stats": {
+      "users": "ንቑራት ተጠቃሚታት",
+      "workflows": "ስራሕ ፍሰታት ተፈጢሩ",
+      "uptime": "ኣገልግሎት ማያለል",
+      "support": "ደገፍ"
+    }
+  },
+  "builder": {
+    "title": "ሓድሽ ስራሕ ፍሰት ፍጠር",
+    "steps": {
+      "select_trigger": "ጸለመ ምረጽ",
+      "add_actions": "ተግባራት ዕምሩ",
+      "configure": "ኣርህ",
+      "review": "ምርምር"
+    },
+    "choose_trigger": "ስራሕ ፍሰትኩም ብኸመይ ከም ዝጅምር ምረጹ",
+    "selected_trigger": "ጸለመ ተመሪጹ",
+    "add_actions_description": "ጸለመ ክፍጸም ከሎ ክፍጽም ዘለኻ ተግባራት ምረጽ",
+    "configure_workflow": "ስራሕ ፍሰትኩም ኣርህ",
+    "review_workflow": "ስራሕ ፍሰትኩም ምርምር",
+    "workflow_name": "ስም ስራሕ ፍሰት",
+    "workflow_description": "መግለጺ",
+    "name_placeholder": "ስም ስራሕ ፍሰት ኣእትዉ",
+    "description_placeholder": "እዚ ስራሕ ፍሰት እንታይ ከም ዝገብር ግለጹ",
+    "name_helper": "ስራሕ ፍሰትኩም ግላጺ ስም ሃቡ",
+    "description_helper": "እዚ ስራሕ ፍሰት እንታይ ከም ዝገብር ግለጹ",
+    "selected_actions": "ተግባራት ተመሪጾም",
+    "trigger": "ጸለመ",
+    "actions": "ተግባራት",
+    "back": "ተመለስ",
+    "next": "ቀጺል",
+    "create_workflow": "ስራሕ ፍሰት ፍጠር",
+    "configure_action": "ኣርህ",
+    "remove": "ሰርዝ",
+    "save_configuration": "ማሻኻኺ ኣሕዝን",
+    "cancel": "ኣትርፍ",
+    "workflow_details": "ዝርዝር ስራሕ ፍሰት",
+    "review_trigger": "ጸለመ",
+    "review_actions": "ተግባራት",
+    "configured": "ተለዊጡ",
+    "no_actions": "ተግባራት ኣይተመረጹን",
+    "required_field": "እዚ መዳህሰይ የድሊ"
+  }
+}
